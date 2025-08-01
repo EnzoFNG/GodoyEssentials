@@ -1,0 +1,99 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35931.192 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{7FDB7E11-5792-437A-B786-88ECD85C43BC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{662E22BC-0049-4346-8E97-8B9ACAFD7F5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.Api", "src\GodoyEssentials.Api\GodoyEssentials.Api.csproj", "{5B021C39-155B-4CAF-A2A9-96250BF12848}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.EFCore", "src\GodoyEssentials.EFCore\GodoyEssentials.EFCore.csproj", "{458023A5-A5DE-4AEA-A8E5-42437C5C2740}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.MongoDB", "src\GodoyEssentials.MongoDB\GodoyEssentials.MongoDB.csproj", "{2FE87609-E6EE-473C-ADEA-E169730BECDC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.GraphQL", "src\GodoyEssentials.GraphQL\GodoyEssentials.GraphQL.csproj", "{66069B49-981D-40C3-8EB2-D9D02AD7D3D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.RabbitMQ", "src\GodoyEssentials.RabbitMQ\GodoyEssentials.RabbitMQ.csproj", "{2DA1D825-5091-47BC-993C-538E5918DCA1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.Redis", "src\GodoyEssentials.Redis\GodoyEssentials.Redis.csproj", "{EF60C52E-16DF-4A29-B928-73E84D4E181B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.GcpStorage", "src\GodoyEssentials.GcpStorage\GodoyEssentials.GcpStorage.csproj", "{B560D13F-7CC6-4EF5-996C-FA6D3DDF175D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials", "src\GodoyEssentials\GodoyEssentials.csproj", "{749BA70C-DDD8-4AD1-BA3D-F653DCDB750B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.Smtp", "src\GodoyEssentials.Smtp\GodoyEssentials.Smtp.csproj", "{279678DE-502F-46F8-9530-33B2A40086B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.SignalR", "src\GodoyEssentials.SignalR\GodoyEssentials.SignalR.csproj", "{31CA128A-A4F9-4B13-84AB-98901533A530}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GodoyEssentials.Base", "src\GodoyEssentials.Base\GodoyEssentials.Base.csproj", "{5762FD6E-9A03-4151-8A8A-1B9A2B7ADC9B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B021C39-155B-4CAF-A2A9-96250BF12848}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B021C39-155B-4CAF-A2A9-96250BF12848}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B021C39-155B-4CAF-A2A9-96250BF12848}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B021C39-155B-4CAF-A2A9-96250BF12848}.Release|Any CPU.Build.0 = Release|Any CPU
+		{458023A5-A5DE-4AEA-A8E5-42437C5C2740}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{458023A5-A5DE-4AEA-A8E5-42437C5C2740}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{458023A5-A5DE-4AEA-A8E5-42437C5C2740}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{458023A5-A5DE-4AEA-A8E5-42437C5C2740}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FE87609-E6EE-473C-ADEA-E169730BECDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FE87609-E6EE-473C-ADEA-E169730BECDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FE87609-E6EE-473C-ADEA-E169730BECDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FE87609-E6EE-473C-ADEA-E169730BECDC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66069B49-981D-40C3-8EB2-D9D02AD7D3D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66069B49-981D-40C3-8EB2-D9D02AD7D3D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66069B49-981D-40C3-8EB2-D9D02AD7D3D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66069B49-981D-40C3-8EB2-D9D02AD7D3D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DA1D825-5091-47BC-993C-538E5918DCA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DA1D825-5091-47BC-993C-538E5918DCA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DA1D825-5091-47BC-993C-538E5918DCA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DA1D825-5091-47BC-993C-538E5918DCA1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF60C52E-16DF-4A29-B928-73E84D4E181B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF60C52E-16DF-4A29-B928-73E84D4E181B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF60C52E-16DF-4A29-B928-73E84D4E181B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF60C52E-16DF-4A29-B928-73E84D4E181B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B560D13F-7CC6-4EF5-996C-FA6D3DDF175D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B560D13F-7CC6-4EF5-996C-FA6D3DDF175D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B560D13F-7CC6-4EF5-996C-FA6D3DDF175D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B560D13F-7CC6-4EF5-996C-FA6D3DDF175D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{749BA70C-DDD8-4AD1-BA3D-F653DCDB750B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{749BA70C-DDD8-4AD1-BA3D-F653DCDB750B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{749BA70C-DDD8-4AD1-BA3D-F653DCDB750B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{749BA70C-DDD8-4AD1-BA3D-F653DCDB750B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{279678DE-502F-46F8-9530-33B2A40086B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{279678DE-502F-46F8-9530-33B2A40086B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{279678DE-502F-46F8-9530-33B2A40086B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{279678DE-502F-46F8-9530-33B2A40086B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31CA128A-A4F9-4B13-84AB-98901533A530}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31CA128A-A4F9-4B13-84AB-98901533A530}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31CA128A-A4F9-4B13-84AB-98901533A530}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31CA128A-A4F9-4B13-84AB-98901533A530}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5762FD6E-9A03-4151-8A8A-1B9A2B7ADC9B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5762FD6E-9A03-4151-8A8A-1B9A2B7ADC9B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5762FD6E-9A03-4151-8A8A-1B9A2B7ADC9B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5762FD6E-9A03-4151-8A8A-1B9A2B7ADC9B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5B021C39-155B-4CAF-A2A9-96250BF12848} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{458023A5-A5DE-4AEA-A8E5-42437C5C2740} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{2FE87609-E6EE-473C-ADEA-E169730BECDC} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{66069B49-981D-40C3-8EB2-D9D02AD7D3D0} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{2DA1D825-5091-47BC-993C-538E5918DCA1} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{EF60C52E-16DF-4A29-B928-73E84D4E181B} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{B560D13F-7CC6-4EF5-996C-FA6D3DDF175D} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{749BA70C-DDD8-4AD1-BA3D-F653DCDB750B} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{279678DE-502F-46F8-9530-33B2A40086B8} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{31CA128A-A4F9-4B13-84AB-98901533A530} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+		{5762FD6E-9A03-4151-8A8A-1B9A2B7ADC9B} = {7FDB7E11-5792-437A-B786-88ECD85C43BC}
+	EndGlobalSection
+EndGlobal
